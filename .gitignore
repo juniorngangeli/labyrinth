@@ -1,0 +1,6 @@
+# Executables produits par make
+solveur_dfs
+solveur_bfs
+
+# Fichiers macOS
+.DS_Store
